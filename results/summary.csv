@@ -1,0 +1,15 @@
+key,value
+pairs_of_years,8
+mean_spearman_years,2.77555756156e-17
+spearman_ci_low,-0.258928571429
+spearman_ci_high,0.247023809524
+top2_in_top_half_total,6
+top2_cases,16
+bootstrap_resamples,10000
+bootstrap_seed,20261004
+avg_pair_corr_full,0.423556417047
+avg_pair_corr_pre,0.256101219691
+avg_pair_corr_shock,0.693018344957
+avg_pair_corr_post,0.365844542314
+months,119
+returns,2492

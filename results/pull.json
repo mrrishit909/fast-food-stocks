@@ -1,0 +1,10 @@
+{
+  "pulled": "2026-10-04",
+  "files": {
+    "bars.csv": {
+      "url": "cut from bars.csv of the stock-time-series project (same API call, feed=sip, adjustment=all) (feed=sip, adjustment=all, 1Day, symbols: MCD SBUX YUM CMG DPZ QSR WEN DRI SPY)",
+      "bytes": 1205299,
+      "sha256": "8fb8c2e9f49855990b35930f8f8a1834ef71daa2cd7838e2609a7a91d7bcf4d1"
+    }
+  }
+}
